@@ -1,0 +1,8 @@
+https://code.visualstudio.com/docs/datascience/jupyter-notebooks
+
+py --version
+py jupyter --version
+py -m venv stats-env
+.\stats-env\Scripts\activate
+ctrl+shift+p to select python interpreter
+pip install jupyter
