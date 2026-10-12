@@ -6,3 +6,7 @@ py -m venv stats-env
 .\stats-env\Scripts\activate
 ctrl+shift+p to select python interpreter
 pip install jupyter
+
+py -m pip install pingouin
+py -m pip install pandas
+py -m pip install openpyxl
