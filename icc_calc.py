@@ -5,7 +5,7 @@ import pingouin as pg
 # 1. LOAD DATA
 # ==========================================
 
-df = pd.read_excel("data.xlsx")
+df = pd.read_excel("educ_b_data.xlsx")
 
 id_cols = ["scenario", "rater"]
 metrics = [c for c in df.columns if c not in id_cols]
@@ -145,7 +145,7 @@ print(rater_summary.to_string(index=False))
 # 5. SAVE RESULTS TO EXCEL
 # ==========================================
 
-with pd.ExcelWriter("icc_and_rater_results.xlsx") as writer:
+with pd.ExcelWriter("educ_b_results.xlsx") as writer:
     icc_results.to_excel(
         writer,
         sheet_name="ICC Results",
@@ -158,4 +158,4 @@ with pd.ExcelWriter("icc_and_rater_results.xlsx") as writer:
         index=False
     )
 
-print("\nResults saved to icc_and_rater_results.xlsx")
+print("\nResults saved")
