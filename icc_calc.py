@@ -12,13 +12,13 @@ id_cols = ["Domain", "Chatbot_id_", "Scenario_id", "Metric", "Metric_type", "Rat
 icc_results = []
 
 for metric_name, group in df.groupby("metric"):
-    data  = group[["scenario", "rater_id", "discr_rater_score"]].copy()
+    data  = group[["Scenario_id", "Rater_id", "Discr_score"]].copy()
 
     icc_table = pg.intraclass_corr(
         data=data,
-        targets="scenario_id",
-        raters="rater_id",
-        ratings="disc_rater_score"
+        targets="Scenario_id",
+        raters="Rater_id",
+        ratings="Discr_score"
     )
 
     average = icc_table.loc[
@@ -39,7 +39,7 @@ icc_frame.to_excel("stat_results.xlsx", index=False)
 
 mad_results = []
 
-for rater in df["rater_id"].unique():
+for rater in df["Rater_id"].unique():
     own = df[df["rater"] == rater].copy()
     others = (
         df[df["rater"] != rater]
