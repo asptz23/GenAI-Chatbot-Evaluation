@@ -3,10 +3,23 @@ import pingouin as pg
 
 #--------------------------------------------------------------------------------------------------------------
 
+#Read all data
+
 df = pd.read_excel("all_data.xlsx")
 
 id_cols = ["Domain", "Chatbot_id_", "Scenario_id", "Metric", "Metric_type", "Rater_id", "Rater_type", "Const_score", "Discr_score", "Comments"]
 
+#----------------------------------------------------------------------------------------------------------------
+
+#Select discrete metric values for HEALTH chatbotA with LLM raters: sc1
+healthAsc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') &(df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(healthAsc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+##Select discrete metric values for HEALTH chatbotA with LLM raters: sc2
+
+#Select discrete metric values for HEALTH chatbotA with user raters: sc1
+
+#Select discrete metric values for HEALTH chatbotA with user raters: sc2
 #----------------------------------------------------------------------------------------------------------------
 
 icc_results = []
