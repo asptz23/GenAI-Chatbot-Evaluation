@@ -11,15 +11,106 @@ id_cols = ["Domain", "Chatbot_id_", "Scenario_id", "Metric", "Metric_type", "Rat
 
 #----------------------------------------------------------------------------------------------------------------
 
-#Select discrete metric values for HEALTH chatbotA with LLM raters: sc1
-healthAsc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') &(df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='LLM') & df['Discr_score']]
-print(healthAsc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+#---SHOW DISCRETE METRIC VALUES---#
 
-##Select discrete metric values for HEALTH chatbotA with LLM raters: sc2
+#HEALTH chatbotA
 
-#Select discrete metric values for HEALTH chatbotA with user raters: sc1
+#raterA
+he_chA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#Select discrete metric values for HEALTH chatbotA with user raters: sc2
+#raterB
+he_chA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#raterC
+he_chA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#raterD
+he_chA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & df['Discr_score']]
+print(he_chA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#Users
+he_chA_us1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user1') & (df['Rater_type']=='user') & df['Discr_score']]
+print(he_chA_us1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_us2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user2') & (df['Rater_type']=='user') & df['Discr_score']]
+print(he_chA_us2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_us23 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user23') & (df['Rater_type']=='user') & df['Discr_score']]
+print(he_chA_us23[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_us24 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user24') & (df['Rater_type']=='user') & df['Discr_score']]
+print(he_chA_us24[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_us20 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user20') & (df['Rater_type']=='user') & df['Discr_score']]
+print(he_chA_us20[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chA_us21 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user21') & (df['Rater_type']=='user') & df['Discr_score']]
+print(he_chA_us21[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
 #----------------------------------------------------------------------------------------------------------------
 
 icc_results = []
