@@ -5,7 +5,7 @@ import pingouin as pg
 
 #Read all data
 
-df = pd.read_excel("all_data.xlsx")
+df = pd.read_excel("all_stat_data.xlsx", keep_default_na=False)
 
 id_cols = ["Domain", "Chatbot_id_", "Scenario_id", "Metric", "Metric_type", "Rater_id", "Rater_type", "Const_score", "Discr_score", "Comments"]
 
@@ -92,22 +92,22 @@ he_chA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (d
 print(he_chA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
 #Users
-he_chA_us1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user1') & (df['Rater_type']=='user') & df['Discr_score']]
+he_chA_us1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & df['Discr_score']]
 print(he_chA_us1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
-he_chA_us2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user2') & (df['Rater_type']=='user') & df['Discr_score']]
+he_chA_us2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & df['Discr_score']]
 print(he_chA_us2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
-he_chA_us23 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user23') & (df['Rater_type']=='user') & df['Discr_score']]
+he_chA_us23 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & df['Discr_score']]
 print(he_chA_us23[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
-he_chA_us24 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user24') & (df['Rater_type']=='user') & df['Discr_score']]
+he_chA_us24 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & df['Discr_score']]
 print(he_chA_us24[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
-he_chA_us20 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user20') & (df['Rater_type']=='user') & df['Discr_score']]
+he_chA_us20 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & df['Discr_score']]
 print(he_chA_us20[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
-he_chA_us21 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='user21') & (df['Rater_type']=='user') & df['Discr_score']]
+he_chA_us21 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & df['Discr_score']]
 print(he_chA_us21[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
 
