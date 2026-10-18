@@ -1,6 +1,7 @@
 import pandas as pd
 import pingouin as pg
 import math
+import numpy as np
 
 #Display options
 pd.set_option('display.max_rows', None)
@@ -144,21 +145,59 @@ print(user_averages)
 
 
 #---COMPARE USER AVERAGE TO LLM RATER AVERAGE across all metrics
-s1_llms = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1'), ['Rater_id', 'Scenario_id', 'Discr_score']]
-print(s1_llms)
-print("-------------------------------------------\n")
-avg_s1_rA = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1'), 'Discr_score'].mean()*100)/100
-avg_s2_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc2'), 'Discr_score'].mean()*100)/100
-avg_s3_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc3'), 'Discr_score'].mean()*100)/100
-avg_s4_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc4'), 'Discr_score'].mean()*100)/100
-avg_s5_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc5'), 'Discr_score'].mean()*100)/100
-avg_s6_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc6'), 'Discr_score'].mean()*100)/100
+
+#Discretization
+def score_bucket(x):
+    if 0 <= x <= 0.25:
+        return 0.00
+    elif 0.125 < x <= 0.375:
+        return 0.25
+    elif 0.375 < x <= 0.625:
+        return 0.50
+    elif 0.625 < x <= 0.875:
+        return 0.75
+    elif 0.875 < x <= 1:
+        return 1.00
+    else:
+        return None
+
+
+avg_s1_rA = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1') & (df['Rater_id']=='raterA'), 'Const_score'].mean()*100)/100)
+avg_s2_rA = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc2') & (df['Rater_id']=='raterA'), 'Const_score'].mean()*100)/100)
+avg_s3_rA = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc3') & (df['Rater_id']=='raterA'), 'Const_score'].mean()*100)/100)
+avg_s4_rA = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc4') & (df['Rater_id']=='raterA'), 'Const_score'].mean()*100)/100)
+avg_s5_rA = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc5') & (df['Rater_id']=='raterA'), 'Const_score'].mean()*100)/100)
+avg_s6_rA = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc6') & (df['Rater_id']=='raterA'), 'Const_score'].mean()*100)/100)
+
+avg_s1_rB = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1') & (df['Rater_id']=='raterB'), 'Const_score'].mean()*100)/100)
+avg_s2_rB = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc2') & (df['Rater_id']=='raterB'), 'Const_score'].mean()*100)/100)
+avg_s3_rB = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc3') & (df['Rater_id']=='raterB'), 'Const_score'].mean()*100)/100)
+avg_s4_rB = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc4') & (df['Rater_id']=='raterB'), 'Const_score'].mean()*100)/100)
+avg_s5_rB = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc5') & (df['Rater_id']=='raterB'), 'Const_score'].mean()*100)/100)
+avg_s6_rB = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc6') & (df['Rater_id']=='raterB'), 'Const_score'].mean()*100)/100)
+
+avg_s1_rC = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1') & (df['Rater_id']=='raterC'), 'Const_score'].mean()*100)/100)
+avg_s2_rC = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc2') & (df['Rater_id']=='raterC'), 'Const_score'].mean()*100)/100)
+avg_s3_rC = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc3') & (df['Rater_id']=='raterC'), 'Const_score'].mean()*100)/100)
+avg_s4_rC = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc4') & (df['Rater_id']=='raterC'), 'Const_score'].mean()*100)/100)
+avg_s5_rC = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc5') & (df['Rater_id']=='raterC'), 'Const_score'].mean()*100)/100)
+avg_s6_rC = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc6') & (df['Rater_id']=='raterC'), 'Const_score'].mean()*100)/100)
+
+avg_s1_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1') & (df['Rater_id']=='raterD'), 'Const_score'].mean()*100)/100)
+avg_s2_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc2') & (df['Rater_id']=='raterD'), 'Const_score'].mean()*100)/100)
+avg_s3_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc3') & (df['Rater_id']=='raterD'), 'Const_score'].mean()*100)/100)
+avg_s4_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc4') & (df['Rater_id']=='raterD'), 'Const_score'].mean()*100)/100)
+avg_s5_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc5') & (df['Rater_id']=='raterD'), 'Const_score'].mean()*100)/100)
+avg_s6_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc6') & (df['Rater_id']=='raterD'), 'Const_score'].mean()*100)/100)
 
 
 users_vs_llms = pd.DataFrame({
     'Scenario': ['h_sc1', 'h_sc2', 'h_sc3', 'h_sc4', 'h_sc5', 'h_sc6'],
     'avg user score': [avg_1, avg_2, avg_3, avg_4, avg_5, avg_6],
-
+    'raterA score': [avg_s1_rA, avg_s2_rA, avg_s3_rA, avg_s4_rA, avg_s5_rA, avg_s6_rA],
+    'raterB score': [avg_s1_rB, avg_s2_rB, avg_s3_rB, avg_s4_rB, avg_s5_rB, avg_s6_rB],
+    'raterC score': [avg_s1_rC, avg_s2_rC, avg_s3_rC, avg_s4_rC, avg_s5_rC, avg_s6_rC],
+    'raterD score': [avg_s1_rD, avg_s2_rD, avg_s3_rD, avg_s4_rD, avg_s5_rD, avg_s6_rD]
 
 })
 
