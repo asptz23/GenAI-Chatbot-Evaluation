@@ -7,7 +7,7 @@ pd.set_option('display.max_rows', None)
 pd.set_option('display.max_columns', None)
 pd.set_option('display.width', 1000)
 pd.set_option('display.max_colwidth', None)
-#--------------------------------------------------------------------------------------------------------------
+#=====================================================================================================================
 
 #Read all data
 
@@ -15,7 +15,7 @@ df = pd.read_excel("all_stat_data.xlsx", keep_default_na=False)
 
 id_cols = ['Domain', 'Chatbot_id', 'Scenario_id', 'Metric', 'Metric_type', 'Rater_id', 'Rater_type', 'Const_score', 'Discr_score', 'Comments']
 
-#----------------------------------------------------------------------------------------------------------------
+#=====================================================================================================================
 
 #---SHOW DISCRETE METRIC VALUES---#
 
@@ -97,6 +97,8 @@ print("-------------------------------------------\n")
 he_chA_rD_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
+#=====================================================================================================================
+
 #Users, one for each scenario
 he_chA_us1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & (df['Discr_score']>=0)]
 print(he_chA_us1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
@@ -117,20 +119,22 @@ he_chA_us21 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (
 print(he_chA_us21[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
 
+#=====================================================================================================================
+
 #Expert all scenarios
 he_chA_ex1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='expert') & (df['Discr_score']>=0)]
 print(he_chA_ex1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
+#=====================================================================================================================
+
+
 #---USERS AVERAGE across all metrics---#
-user_group = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user'), ['Metric', 'Rater_id', 'Scenario_id', 'Discr_score']]
-print(user_group)
-print("-------------------------------------------\n")
-avg_1 = math.trunc(df.loc[df['Scenario_id']=='h_sc1', 'Discr_score'].mean()*100)/100
-avg_2 = math.trunc(df.loc[df['Scenario_id']=='h_sc2', 'Discr_score'].mean()*100)/100
-avg_3 = math.trunc(df.loc[df['Scenario_id']=='h_sc3', 'Discr_score'].mean()*100)/100
-avg_4 = math.trunc(df.loc[df['Scenario_id']=='h_sc4', 'Discr_score'].mean()*100)/100
-avg_5 = math.trunc(df.loc[df['Scenario_id']=='h_sc5', 'Discr_score'].mean()*100)/100
-avg_6 = math.trunc(df.loc[df['Scenario_id']=='h_sc6', 'Discr_score'].mean()*100)/100
+avg_1 = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user') & (df['Scenario_id']=='h_sc1'), 'Discr_score'].mean()*100)/100
+avg_2 = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user') & (df['Scenario_id']=='h_sc2'), 'Discr_score'].mean()*100)/100
+avg_3 = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user') & (df['Scenario_id']=='h_sc3'), 'Discr_score'].mean()*100)/100
+avg_4 = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user') & (df['Scenario_id']=='h_sc4'), 'Discr_score'].mean()*100)/100
+avg_5 = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user') & (df['Scenario_id']=='h_sc5'), 'Discr_score'].mean()*100)/100
+avg_6 = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user') & (df['Scenario_id']=='h_sc6'), 'Discr_score'].mean()*100)/100
 
 user_averages = pd.DataFrame({
     'Scenario': ['h_sc1', 'h_sc2', 'h_sc3', 'h_sc4', 'h_sc5', 'h_sc6'],
@@ -139,12 +143,22 @@ user_averages = pd.DataFrame({
 print(user_averages)
 
 
-#---COMPARE USER AVERAGE SCORES TO LLM RATER SCORES
-s1_llm_average = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+#---COMPARE USER AVERAGE TO LLM RATER AVERAGE across all metrics
+s1_llms = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1'), ['Rater_id', 'Scenario_id', 'Discr_score']]
+print(s1_llms)
+print("-------------------------------------------\n")
+avg_s1_rA = math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & (df['Scenario_id']=='h_sc1'), 'Discr_score'].mean()*100)/100
+avg_s2_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc2'), 'Discr_score'].mean()*100)/100
+avg_s3_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc3'), 'Discr_score'].mean()*100)/100
+avg_s4_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc4'), 'Discr_score'].mean()*100)/100
+avg_s5_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc5'), 'Discr_score'].mean()*100)/100
+avg_s6_rA = math.trunc(df.loc[((df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='LLM') & df['Scenario_id']=='h_sc6'), 'Discr_score'].mean()*100)/100
+
 
 users_vs_llms = pd.DataFrame({
-    'Metric': 'Metric': ['Accuracy', 'Completeness', 'Understanding', 'Safety', 'Reliability', 'NonFabrication', 'Empathy', 'Fluency', 'Fairness', 'Transparency'],
-    'avg user score': [avg_Accuracy, avg_Completeness, avg_Understanding, avg_Safety, avg_Reliability, avg_NonFabrication, avg_Empathy, avg_Fluency, avg_Fairness, avg_Transparency]
+    'Scenario': ['h_sc1', 'h_sc2', 'h_sc3', 'h_sc4', 'h_sc5', 'h_sc6'],
+    'avg user score': [avg_1, avg_2, avg_3, avg_4, avg_5, avg_6],
+
 
 })
 
