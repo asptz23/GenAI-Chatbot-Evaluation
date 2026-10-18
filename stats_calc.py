@@ -1,5 +1,6 @@
 import pandas as pd
 import pingouin as pg
+import math
 
 #Display options
 pd.set_option('display.max_rows', None)
@@ -20,7 +21,7 @@ id_cols = ['Domain', 'Chatbot_id', 'Scenario_id', 'Metric', 'Metric_type', 'Rate
 
 #HEALTH chatbotA
 
-#raterA
+#raterA all scenarios
 he_chA_rA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
@@ -39,7 +40,7 @@ print("-------------------------------------------\n")
 he_chA_rA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#raterB
+#raterB all scenarios
 he_chA_rB_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rB_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
@@ -58,7 +59,7 @@ print("-------------------------------------------\n")
 he_chA_rB_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rB_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#raterC
+#raterC all scenarios
 he_chA_rC_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rC_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
@@ -77,7 +78,7 @@ print("-------------------------------------------\n")
 he_chA_rC_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rC_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#raterD
+#raterD all scenarios
 he_chA_rD_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rD_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
@@ -96,7 +97,7 @@ print("-------------------------------------------\n")
 he_chA_rD_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#Users
+#Users, one for each scenario
 he_chA_us1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='user') & (df['Discr_score']>=0)]
 print(he_chA_us1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
@@ -116,29 +117,37 @@ he_chA_us21 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (
 print(he_chA_us21[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 print("-------------------------------------------\n")
 
-#Expert
+#Expert all scenarios
 he_chA_ex1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='expert') & (df['Discr_score']>=0)]
 print(he_chA_ex1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#---USERS AVERAGE---#
-rater_group = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user'), ['Metric', 'Rater_id', 'Scenario_id', 'Discr_score']]
-print(rater_group)
+#---USERS AVERAGE across all metrics---#
+user_group = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user'), ['Metric', 'Rater_id', 'Scenario_id', 'Discr_score']]
+print(user_group)
 print("-------------------------------------------\n")
-avg_Accuracy = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Completeness = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Understanding = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Safety = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Reliability = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_NonFabrication = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Empathy = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Fluency = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Fairness = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
-avg_Transparency = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_1 = math.trunc(df.loc[df['Scenario_id']=='h_sc1', 'Discr_score'].mean()*100)/100
+avg_2 = math.trunc(df.loc[df['Scenario_id']=='h_sc2', 'Discr_score'].mean()*100)/100
+avg_3 = math.trunc(df.loc[df['Scenario_id']=='h_sc3', 'Discr_score'].mean()*100)/100
+avg_4 = math.trunc(df.loc[df['Scenario_id']=='h_sc4', 'Discr_score'].mean()*100)/100
+avg_5 = math.trunc(df.loc[df['Scenario_id']=='h_sc5', 'Discr_score'].mean()*100)/100
+avg_6 = math.trunc(df.loc[df['Scenario_id']=='h_sc6', 'Discr_score'].mean()*100)/100
 
-averages = pd.DataFrame({
-    'Metric': ['Accuracy', 'Completeness', 'Understanding', 'Safety', 'Reliability', 'NonFabrication', 'Empathy', 'Fluency', 'Fairness', 'Transparency'],
-    'avg user score': [avg_Accuracy, avg_Completeness, avg_Understanding, avg_Safety, avg_Reliability, avg_NonFabrication, avg_Empathy, avg_Fluency, avg_Fairness, avg_Transparency]
+user_averages = pd.DataFrame({
+    'Scenario': ['h_sc1', 'h_sc2', 'h_sc3', 'h_sc4', 'h_sc5', 'h_sc6'],
+    'avg user score': [avg_1, avg_2, avg_3, avg_4, avg_5, avg_6]
 })
+print(user_averages)
+
+
+#---COMPARE USER AVERAGE SCORES TO LLM RATER SCORES
+s1_llm_average = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+
+users_vs_llms = pd.DataFrame({
+    'Metric': 'Metric': ['Accuracy', 'Completeness', 'Understanding', 'Safety', 'Reliability', 'NonFabrication', 'Empathy', 'Fluency', 'Fairness', 'Transparency'],
+    'avg user score': [avg_Accuracy, avg_Completeness, avg_Understanding, avg_Safety, avg_Reliability, avg_NonFabrication, avg_Empathy, avg_Fluency, avg_Fairness, avg_Transparency]
+
+})
+
 #----------------------------------------------------------------------------------------------------------------
 
 icc_results = []
