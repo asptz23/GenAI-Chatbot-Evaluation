@@ -193,16 +193,26 @@ avg_s6_rD = score_bucket(math.trunc(df.loc[(df['Domain']=='HEALTH') & (df['Chatb
 
 users_vs_llms = pd.DataFrame({
     'Scenario': ['h_sc1', 'h_sc2', 'h_sc3', 'h_sc4', 'h_sc5', 'h_sc6'],
-    'avg user score': [avg_1, avg_2, avg_3, avg_4, avg_5, avg_6],
-    'raterA score': [avg_s1_rA, avg_s2_rA, avg_s3_rA, avg_s4_rA, avg_s5_rA, avg_s6_rA],
-    'raterB score': [avg_s1_rB, avg_s2_rB, avg_s3_rB, avg_s4_rB, avg_s5_rB, avg_s6_rB],
-    'raterC score': [avg_s1_rC, avg_s2_rC, avg_s3_rC, avg_s4_rC, avg_s5_rC, avg_s6_rC],
-    'raterD score': [avg_s1_rD, avg_s2_rD, avg_s3_rD, avg_s4_rD, avg_s5_rD, avg_s6_rD]
+    'user avg': [avg_1, avg_2, avg_3, avg_4, avg_5, avg_6],
+    'raterA avg': [avg_s1_rA, avg_s2_rA, avg_s3_rA, avg_s4_rA, avg_s5_rA, avg_s6_rA],
+    'raterB avg': [avg_s1_rB, avg_s2_rB, avg_s3_rB, avg_s4_rB, avg_s5_rB, avg_s6_rB],
+    'raterC avg': [avg_s1_rC, avg_s2_rC, avg_s3_rC, avg_s4_rC, avg_s5_rC, avg_s6_rC],
+    'raterD avg': [avg_s1_rD, avg_s2_rD, avg_s3_rD, avg_s4_rD, avg_s5_rD, avg_s6_rD]
 
 })
+print(users_vs_llms)
 
-#----------------------------------------------------------------------------------------------------------------
 
+#PAIRED-t-test between user avg and rater's avg
+users_t_raterA = pg.ttest(
+    x=users_vs_llms['user avg'],
+    y=users_vs_llms['raterA avg'],
+    paired=True
+)
+print(users_t_raterA.T)
+
+
+#=======================================================================================================
 icc_results = []
 
 for metric_name, group in df.groupby("metric"):
