@@ -4,7 +4,7 @@ import pingouin as pg
 #Display options
 pd.set_option('display.max_rows', None)
 pd.set_option('display.max_columns', None)
-pd.set_option('display.width', None)
+pd.set_option('display.width', 1000)
 pd.set_option('display.max_colwidth', None)
 #--------------------------------------------------------------------------------------------------------------
 
@@ -120,10 +120,25 @@ print("-------------------------------------------\n")
 he_chA_ex1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_type']=='expert') & (df['Discr_score']>=0)]
 print(he_chA_ex1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
 
-#---COMPARE METRIC VALUES OF RATERS AND USER AVERAGE---#
-rater_group = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user'), ['Rater_id', 'Scenario_id', 'Discr_score']]
+#---USERS AVERAGE---#
+rater_group = df.loc[(df['Domain']=='HEALTH') & (df['Chatbot_id']=='chatbotA') & (df['Rater_type']=='user'), ['Metric', 'Rater_id', 'Scenario_id', 'Discr_score']]
 print(rater_group)
+print("-------------------------------------------\n")
+avg_Accuracy = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Completeness = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Understanding = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Safety = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Reliability = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_NonFabrication = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Empathy = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Fluency = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Fairness = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
+avg_Transparency = df.loc[df['Metric']=='Accuracy', 'Discr_score'].mean()
 
+averages = pd.DataFrame({
+    'Metric': ['Accuracy', 'Completeness', 'Understanding', 'Safety', 'Reliability', 'NonFabrication', 'Empathy', 'Fluency', 'Fairness', 'Transparency'],
+    'avg user score': [avg_Accuracy, avg_Completeness, avg_Understanding, avg_Safety, avg_Reliability, avg_NonFabrication, avg_Empathy, avg_Fluency, avg_Fairness, avg_Transparency]
+})
 #----------------------------------------------------------------------------------------------------------------
 
 icc_results = []
