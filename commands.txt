@@ -10,3 +10,6 @@ pip install jupyter
 py -m pip install pingouin
 py -m pip install pandas
 py -m pip install openpyxl
+
+
+alt+down arrow to move cell down
