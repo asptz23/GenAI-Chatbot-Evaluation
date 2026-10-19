@@ -10,7 +10,7 @@ pd.set_option('display.width', 1000)
 pd.set_option('display.max_colwidth', None)
 #=====================================================================================================================
 
-#Read all data
+#READ ALL DATA
 
 df = pd.read_excel("all_stat_data.xlsx", keep_default_na=False)
 
@@ -18,9 +18,10 @@ id_cols = ['Domain', 'Chatbot_id', 'Scenario_id', 'Metric', 'Metric_type', 'Rate
 
 #=====================================================================================================================
 
-#---SHOW DISCRETE METRIC VALUES---#
+#-----------------------------------SHOW DISCRETE METRIC VALUES------------------------------------------------------------------#
 
-#HEALTH chatbotA
+
+#--------------------------------------HEALTH chatbotA---------------------------------------------------------------------------#
 
 #raterA all scenarios
 he_chA_rA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
@@ -97,6 +98,412 @@ print(he_chA_rD_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id'
 print("-------------------------------------------\n")
 he_chA_rD_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
 print(he_chA_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#--------------------------------------HEALTH chatbotB---------------------------------------------------------------------------#
+
+#raterA all scenarios
+he_chB_rA_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rA_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rA_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rA_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rA_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rA_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#raterB all scenarios
+he_chB_rB_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rB_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rB_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rB_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rB_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rB_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rB_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rB_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rB_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rB_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rB_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rB_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#raterC all scenarios
+he_chB_rC_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rC_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rC_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rC_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rC_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rC_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rC_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rC_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rC_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rC_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rC_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rC_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#raterD all scenarios
+he_chB_rD_sc1 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rD_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rD_sc2 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rD_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rD_sc3 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rD_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rD_sc4 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rD_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rD_sc5 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rD_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+he_chB_rD_sc6 = df[(df['Domain']=='HEALTH') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'h_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(he_chB_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+
+#--------------------------------------ECOMM chatbotA---------------------------------------------------------------------------#
+
+#raterA all scenarios
+ec_chA_rA_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rA_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rA_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rA_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rA_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rA_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterB all scenarios
+ec_chA_rB_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rB_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rB_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rB_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rB_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rB_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rB_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rB_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rB_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterC all scenarios
+ec_chA_rC_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rC_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rC_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rC_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rC_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rC_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rC_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rC_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rC_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rC_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rC_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rC_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterD all scenarios
+ec_chA_rD_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rD_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rD_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rD_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rD_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rD_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rD_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rD_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rD_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rD_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chA_rD_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chA_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#--------------------------------------ECOMM chatbotB---------------------------------------------------------------------------#
+
+#raterA all scenarios
+ec_chB_rA_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterB all scenarios
+ec_chB_rA_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rA_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterC all scenarios
+ec_chB_rC_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rC_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rC_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rC_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rC_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rC_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rC_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rC_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rC_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rC_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rC_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rC_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterD all scenarios
+ec_chB_rD_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rD_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rD_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rD_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rD_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rD_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rD_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rD_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rD_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rD_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ec_chB_rD_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ec_chB_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#--------------------------------------EDUC chatbotA---------------------------------------------------------------------------#
+
+#raterA all scenarios
+ed_chA_rA_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rA_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rA_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rA_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rA_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rA_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterB all scenarios
+ed_chA_rB_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rB_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rB_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rB_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rB_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rB_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rB_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rB_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rB_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rB_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rB_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rB_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterC all scenarios
+ed_chA_rC_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rC_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rC_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rC_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rC_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rC_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rC_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rC_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rC_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rC_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rC_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rC_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterD all scenarios
+ed_chA_rD_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rD_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rD_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rD_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rD_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rD_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rD_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rD_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rD_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rD_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chA_rD_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotA') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chA_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#--------------------------------------EDUC chatbotB---------------------------------------------------------------------------#
+
+#raterA all scenarios
+ed_chB_rA_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rA_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rA_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rA_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rA_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rA_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rA_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rA_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rA_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rA_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rA_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterA') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rA_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterB all scenarios
+ed_chB_rB_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rB_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rB_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rB_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rB_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rB_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rB_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rB_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rB_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rB_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rB_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterB') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rB_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterC all scenarios
+ed_chB_rC_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rC_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rC_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rC_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rC_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rC_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rC_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rC_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rC_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rC_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rC_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterC') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rC_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+
+#raterD all scenarios
+ed_chB_rD_sc1 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc1') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rD_sc1[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rD_sc2 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc2') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rD_sc2[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rD_sc3 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc3') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rD_sc3[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rD_sc4 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc4') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rD_sc4[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rD_sc5 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc5') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rD_sc5[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
+ed_chB_rD_sc6 = df[(df['Domain']=='ECOMM') & (df['Chatbot_id'] == 'chatbotB') & (df['Scenario_id'] == 'ec_sc6') & (df['Metric']) & (df['Metric_type']=='all_types') & (df['Rater_id']=='raterD') & (df['Rater_type']=='LLM') & (df['Discr_score']>=0)]
+print(ed_chB_rD_sc6[['Domain', 'Chatbot_id', 'Metric', 'Rater_id', 'Scenario_id', 'Discr_score']])
+print("-------------------------------------------\n")
 
 #=====================================================================================================================
 
