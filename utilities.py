@@ -29,7 +29,9 @@ METRIC_NAME_COL = {
     'values': ['_Accuracy', '_Completeness', '_Understanding', '_Safety', '_Reliability', '_Non-Fabrication', '_Empathy', '_Fluency', '_Fairness', '_Transparency', '_Relevance', '_Answerability', '_Diversity', '_Anthropomorphism', '_Coherence', '_Interactivity', '_Adaptability', '_Effectiveness', '_Wellness', '_Integrity', '_Satisfaction', '_Ease-of-use', '_Appearance', '_Trust', '_Overreliance']
 }
 
+
 METRIC_DESCR_COL = 'Metric_description'
+
 
 RATER_ID_COL = {
     'name': 'Rater_id',
