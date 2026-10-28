@@ -35,7 +35,11 @@ METRIC_DESCR_COL = 'Metric_description'
 
 RATER_ID_COL = {
     'name': 'Rater_id',
-    'values': ['_user1', '_user2', '_user3', '_user4', '_user5', '_user6', '_user7', '_user8', '_user9', '_user10', '_user11', '_user12', '_expert1', '_expert2', '_expert3', 'raterA', 'raterB', 'raterC', 'raterD']
+    'values': {
+        'LLM': ['raterA', 'raterB', 'raterC', 'raterD'],
+        'user': ['_user1', '_user2', '_user3', '_user4', '_user5', '_user6', '_user7', '_user8', '_user9', '_user10', '_user11', '_user12'],
+        'expert': ['_expert1', '_expert2', '_expert3']
+    }
 }
 
 RATER_TYPE_COL = {
