@@ -13,3 +13,5 @@ py -m pip install openpyxl
 
 
 alt+down arrow to move cell down
+shift tab to untab multiple lines
+ctrl + / to comment or uncomment multiple lines
