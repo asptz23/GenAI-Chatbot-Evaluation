@@ -15,7 +15,7 @@ CHATBOT_ID_COL = {
 
 SCENARIO_ID_COL = {
     'name': 'Scenario_id',
-    'values': ['_sc1', '_sc2', '_sc3', '_sc4', '_sc5', '_sc6']
+    'values': ['_sc1', '_sc2', '_sc3', '_sc4', '_sc5', '_sc6', 'all_scenarios']
 }
 
 METRIC_ID_COL = {
@@ -38,7 +38,7 @@ RATER_ID_COL = {
     'values': {
         'LLM': ['raterA', 'raterB', 'raterC', 'raterD'],
         'user': ['_user1', '_user2', '_user3', '_user4', '_user5', '_user6', '_user7', '_user8', '_user9', '_user10', '_user11', '_user12'],
-        'expert': ['_expert1', '_expert2', '_expert3']
+        'expert': ['expert1', 'expert2', 'expert3']
     }
 }
 
