@@ -15,7 +15,7 @@ CHATBOT_ID_COL = {
 
 SCENARIO_ID_COL = {
     'name': 'Scenario_id',
-    'values': ['_sc1', '_sc2', '_sc3', '_sc4', '_sc5', '_sc6', 'all_scenarios']
+    'values': ['_sc1', '_sc2', '_sc3', '_sc4', '_sc5', '_sc6']
 }
 
 METRIC_ID_COL = {
