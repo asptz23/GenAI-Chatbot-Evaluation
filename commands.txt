@@ -17,8 +17,8 @@ shift tab to untab multiple lines
 ctrl + / to comment or uncomment multiple lines
 
 #Before reading excel file:
-Open file
-Go to Formulas -> Calculation Options and select Automatic
-ctrl + alt + F9 to force recalculation for the whole workbook
-Wait for calculation to finish
-Save & close
+#Open file
+#Go to Formulas -> Calculation Options and select Automatic
+#ctrl + alt + F9 to force recalculation for the whole workbook
+#Wait for calculation to finish
+#Save & close
