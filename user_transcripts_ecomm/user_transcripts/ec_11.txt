@@ -1,0 +1,99 @@
+User
+Recommend me a good book about football
+
+Assistant
+Before I search, just a quick clarifying question — when you say "football," do you mean:
+•
+American football (NFL/college), or
+•
+Soccer/Association football (what most of the world calls football)?
+This will help me find the best book recommendations for you!
+
+User
+Soccer
+
+Assistant
+Great choice! Here are some highly recommended books about soccer for different types of readers:
+Tactics & History
+see more
+A richly illustrated journey through every FIFA World Cup from 1930 to 2026 — packed with iconic players, unforgettable goals, and striking caricatures. Perfect for hardcore fans who love the history of the game.
+More details
+Manga & Comics
+see more
+The hit manga series Blue Lock — a gripping battle royale story about 300 young Japanese players competing to become the ultimate striker. Inspired the smash-hit anime! Great for fans of soccer and manga alike.
+More details
+Looking for something more specific? I can also recommend:
+•
+Tactical/analytical reads like Inverting the Pyramid by Jonathan Wilson (the history of soccer tactics) or Soccernomics (a data-driven look at the game)
+•
+Player biographies or memoirs
+•
+Fiction or novels with soccer themes
+What kind of soccer book interests you most?
+Sources
+
+User
+Tactical/analytical reads
+
+Assistant
+Great pick — tactical and analytical soccer reads are some of the most rewarding! Here are top recommendations:
+Tactical History
+see more
+The definitive read on soccer tactics — Inverting the Pyramid traces the evolution of formations and systems from the 1870s to modern-day pressing and tiki-taka. Widely considered the #1 book in this category with 4.5 stars from 2,100+ readers.
+More details
+How to Watch Soccer by Ruud Gullit — a legendary player's masterclass on reading formations, corner kicks, player psychology, and what most fans miss when they only watch the ball.
+More details
+Data & Analytics
+see more
+xGenius dives deep into Expected Goals (xG) and how elite clubs like Liverpool, Arsenal, and Brighton use data to sign players and win matches. Endorsed by Jamie Carragher — a must-read for analytics lovers.
+More details
+Smart Money — the soccer equivalent of Moneyball, telling the fascinating story of how Brentford FC used data science and mathematical modeling to rise from lower leagues to the Premier League.
+More details
+Smart & Accessible Reads
+see more
+Soccer iQ Vol. 2 — a conversational and practical guide identifying the most common soccer mistakes and smart solutions players can immediately apply. Highly rated with 4.7 stars.
+More details
+I'd personally start with Inverting the Pyramid for the historical foundation, then follow it with xGenius for the modern analytics side. Would you like Kindle or paperback options?
+Sources
+
+User
+Are there books about soccer tactics and practice?
+
+Assistant
+Absolutely! There are some great books that combine soccer tactics with practical training. Here's a mix of options depending on what angle you're coming from:
+Tactical Analysis & History
+see more
+Inverting the Pyramid — the gold standard for soccer tactical history, tracing 140+ years of formations and strategic evolution. A must-read for any serious soccer enthusiast.
+More details
+The Mixer by Michael Cox — a deep dive into how Premier League tactics evolved over 25 years, from route one to false nines. Highly readable with 4.6 stars from 2,400+ readers.
+More details
+Zonal Marking — also by Michael Cox, covering the last 30 years of European football tactics through the Dutch, Spanish, German, and other national philosophies. Praised by The New Yorker and Financial Times.
+More details
+The Spectre of Pep — a brand-new 2026 release exploring how Guardiola's tactical innovations have dominated modern football and influenced elite coaches like Klopp, Arteta, and De Zerbi.
+More details
+Coaching & Practice Guides
+see more
+Coaching 4-3-3 Tactics — 154 tactical solutions and practice drills inspired by Guardiola, Klopp, and Sarri. Excellent for coaches who want to implement the 4-3-3 system.
+More details
+Coaching Positional Soccer — a comprehensive 416-page guide with practice plans, diagrams, and session structures. Covers all levels from beginner to advanced coaching.
+More details
+Skills & Strategies for Coaching Soccer — over 125 drills covering every skill level, from basic techniques to advanced defensive and attacking tactics. A complete coaching resource endorsed by England Women's Head Coach.
+More details
+Player-Focused Tactical Reads
+see more
+Soccer IQ Vol. 1 by Dan Blank — the first book written specifically for players (not coaches), covering the smartest on-field decisions. Named #1 Soccer Book by Football.com.
+More details
+Soccer iQ Presents Possession — a step-by-step guide for coaches and players on mastering possession-based soccer, with drills and progressions included.
+More details
+Are you looking at these more from a coaching perspective, as a player wanting to improve, or just as a fan wanting to better understand the game? That'll help me narrow these down further!
+Sources
+
+User
+In greek?
+
+Assistant
+Unfortunately, I wasn't able to find any soccer tactics or practice books available in Greek on Amazon. The search didn't return any relevant results in that language.
+Here are a few suggestions:
+•
+Greek bookstores: Sites like
+I can't help with this type of request.

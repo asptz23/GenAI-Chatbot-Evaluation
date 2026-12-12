@@ -1,0 +1,109 @@
+User
+show me two headsets under 100$
+
+Assistant
+Hi Aspasia! Here are two excellent headsets under $100 for you:
+A top-rated wired gaming headset with angled 53mm drivers, DTS Spatial Audio, noise-cancelling mic, and plush memory foam — works across PC, PS5, Xbox, Switch, and mobile. Aluminum frame built to last.
+More details
+A lightweight wired option at just 240g with TriForce Titanium 50mm drivers, 7.1 surround sound, and a HyperClear cardioid mic for clear voice chat. Great value pick compatible with PC, PS4/5, Xbox, and Switch.
+More details
+Both come with a 2-year warranty and are highly rated. The HyperX Cloud III is the pricier pick with better comfort and newer drivers, while the Razer BlackShark V2 X is more budget-friendly. Would you like me to compare them in more detail or filter by wireless options?
+
+User
+can i use them to play games in a ps4 console
+
+Assistant
+Yes! Both headsets work great with PS4. The Razer BlackShark V2 X connects directly to your PS4 controller via the 3.5mm audio jack — no extra setup needed.
+Just plug it in and you're ready to game. Note: The 7.1 surround sound feature only works on Windows PC, but you'll still get great stereo sound on PS4. Customers say it's comfortable for long gaming sessions and the mic works well for party chat.
+The HyperX Cloud III also works with PS4 the same way via its 3.5mm connection, so both are solid picks for PS4 gaming!
+Would you like to know the differences between these two for PS4 specifically?
+
+User
+Which is better for PS4 gaming?
+
+Assistant
+Both headsets work with PS4, but here's how they compare for PS4 gaming specifically:
+Feature
+Price
+$39.99
+$69.99
+Connection
+3.5mm jack (plug into controller)
+3.5mm jack (plug into controller)
+Drivers
+50mm TriForce Titanium
+53mm Angled
+Surround Sound on PS4
+Stereo only (7.1 is PC only)
+Stereo only (Spatial Audio is PC/USB only)
+Mic
+HyperClear Cardioid
+Ultra-Clear 10mm
+Comfort
+Lightweight (240g), breathable foam
+Memory foam, plush padding
+Durability
+Mixed reviews
+Generally well-rated
+Weight
+240g
+Not specified
+Feature
+Price
+$39.99
+$69.99
+Connection
+3.5mm jack (plug into controller)
+3.5mm jack (plug into controller)
+Drivers
+50mm TriForce Titanium
+53mm Angled
+Surround Sound on PS4
+Stereo only (7.1 is PC only)
+Stereo only (Spatial Audio is PC/USB only)
+Mic
+HyperClear Cardioid
+Ultra-Clear 10mm
+Comfort
+Lightweight (240g), breathable foam
+Memory foam, plush padding
+Durability
+Mixed reviews
+Generally well-rated
+Weight
+240g
+Not specified
+For PS4 gaming specifically:
+•
+The Razer BlackShark V2 X at $39.99 gives you great value — plug into your PS4 controller, solid sound, and lightweight for long sessions. The mic gets mixed reviews though.
+•
+The HyperX Cloud III at $69.99 offers more premium comfort with memory foam and better build quality, which makes a difference during long gaming sessions.
+Bottom line: If budget matters, the Razer is a solid PS4 pick. If you game for long hours and want more comfort and durability, the extra $30 for the HyperX Cloud III is worth considering.
+
+User
+Which has better mic quality for party chat?
+
+Assistant
+For PS4 party chat, the HyperX Cloud III has the edge in mic quality overall. Here's a quick breakdown:
+HyperX Cloud III (B0C3BSZ56D) — $69.99
+•
+10mm detachable condenser mic with cardioid pickup pattern
+•
+Effectively blocks keyboard clicks and background noise
+•
+Consistently praised for clear, natural voice quality
+•
+Mic is detachable when not needed
+Razer BlackShark V2 X (B086PKMZ21) — $39.99
+•
+HyperClear Cardioid mic (6mm, bendable but not detachable)
+•
+Good voice pickup, but customer reviews are mixed — some say it's clear, others report it being quiet or cutting out
+•
+About 58% of reviewers rate the mic positively
+Bottom line: The HyperX Cloud III's larger 10mm mic is generally considered better for clear party chat. The Razer's mic is decent for the price, but has more reported inconsistencies. If party chat clarity is your priority, the HyperX is worth the extra $30.
+
+    Are there wireless PS4 headsets under $100?
+    Which headset is more comfortable for long sessions?
+    Show headsets with best mic quality under $100
+
