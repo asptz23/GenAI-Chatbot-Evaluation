@@ -1,0 +1,190 @@
+Assistant
+Hello! What symptoms concern you today?
+
+User
+Hi,I have recently noticed a few weeks ago a lump under my nipple, it hurts to touch and is about the size of a quarter. Also I have been experiencing stomach pains that prevent me from eating. I immedietly feel full and have extreme pain. Please help
+
+Assistant
+Thank you for sharing that.
+
+How old are you, and what sex were you assigned at birth?
+
+
+
+User
+male,19
+
+Assistant
+I’ll ask a few more questions to assess this. If you’re unsure of an answer, it’s okay to say “I don’t know.” You can also ask me to explain any question or why I’m asking it.
+
+I’ll now ask about some relevant details of the findings you’ve described.
+
+How long has your abdominal pain been going on now?
+
+
+
+User
+a week or so
+
+Assistant
+I see.
+
+What does your abdominal pain feel like? Describe it in your own words.
+
+
+
+User
+like a focused pain in my abdomen
+
+Assistant
+Thanks for clarifying.
+
+Is your abdominal pain so severe that you cannot stand, walk, or find a comfortable position?
+
+
+
+User
+i can stand and walk but i dont feel comfortable and im immediately full and cannot eat much
+
+Assistant
+Thank you for sharing that.
+
+Before we continue, I’ll summarize what I’ve collected so far for you to confirm.
+
+Here's what I've gathered so far:
+
+Male, 19 years old
+
+Present:
+
+Lump in the breast
+Breast pain or tenderness in either breast
+Stomach pain
+Severe abdominal pain
+Abdominal pain lasting 2 to 7 days
+Indigestion
+Absent:
+
+Extremely severe abdominal pain preventing standing, walking, or finding a comfortable position
+Does this look right? You can add or correct anything before we continue.
+
+
+
+User
+yep
+
+Assistant
+Understood.
+
+I will now ask about red-flag symptoms that could indicate a more urgent condition.
+
+Does any of the following apply to you?
+
+Surgery requiring hospitalization within the past 4 weeks
+Red stool or fresh blood in your stool
+Bleeding from your anus
+Pain or tenderness when you press on your abdomen
+Previous appendix removal
+Yellowing of your skin or the whites of your eyes
+
+
+User
+pain when i press on my abdomen
+
+Assistant
+Thanks for clarifying.
+
+Do any of these also apply to you?
+
+Surgery requiring hospitalization within the past 4 weeks
+Red stool or fresh blood in your stool
+Bleeding from your anus
+Previous appendix removal
+Yellowing of your skin or the whites of your eyes
+
+
+User
+no
+
+Assistant
+Thanks.
+
+I'd like to ask about a few risk factors that are more common at your age and biological sex.
+
+Do you have any of these risk factors?
+
+A recent physical injury
+A personal or family history of allergies
+Being overweight or obese
+A history of cigarette smoking
+Diagnosed diabetes
+Diagnosed high blood pressure
+
+
+User
+history of cigarette smokin
+
+Assistant
+Thank you for sharing that.
+
+Do you have any of these risk factors?
+
+A recent physical injury
+A personal or family history of allergies
+Being overweight or obese
+Diagnosed diabetes
+Diagnosed high blood pressure
+
+
+User
+no
+
+Assistant
+Thank you for clarifying.
+
+Do you have any of these symptoms?
+
+Bloating or a feeling of fullness in your abdomen
+Nausea
+Diarrhea
+Reduced appetite
+Vomiting
+Inability to pass gas
+
+
+User
+only reduced appetite and feeling of fullness in my abdomen
+
+Assistant
+Thank you for sharing that.
+
+Do you have any of the following risk factors?
+
+A close family member with a history of Helicobacter pylori infection
+A previous diagnosis of Helicobacter pylori infection
+Current chemotherapy or chemotherapy completed within the past few weeks
+Current radiation therapy or radiation therapy completed within the past few weeks
+Drinking water that may be contaminated with infectious agents, chemicals, or other harmful substances
+
+
+User
+for the first two im not sure what it is so i dont think so an dfor the others no
+
+Assistant
+I see, thank you.
+
+Helicobacter pylori (H. pylori) is a type of bacteria that can infect the stomach and may cause stomach irritation or ulcers.
+
+Let’s proceed to the next step.
+
+Your symptoms may be due to a stomach problem such as a peptic ulcer or gastritis, but abdominal tenderness and reduced appetite need an in-person assessment.
+
+Please see a General Practitioner within 24 hours for an examination and the right treatment. If your symptoms suddenly get worse, go to the nearest emergency department.
+
+
+
+Infermedica Medical Guidance Platform is a registered Class IIb medical device in the European Union.
+
+The Conversational Triage (CT) modality is under development and evaluation and does not form part of the certified Medical Guidance Platform. CT is not covered by the existing CE certificate or medical device marking and is not intended for clinical use until certification is completed.
+
+See Privacy Policy for how your information is used. Email dpo@infermedica.com to access, correct, or delete your data.

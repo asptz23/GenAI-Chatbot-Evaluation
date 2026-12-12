@@ -1,0 +1,116 @@
+Assistant
+If this is an emergency, call 911 or your local emergency number.
+
+Terms accepted
+
+User
+i recently noticed that a few weeks ago a lump appeared under my nipple, it hurts to touch and is about the size of a quarter. also i have been experiencing stomach pains that make me unable to eat because i immediatley feel full and have extreme pain why is this happening
+
+Assistant
+Thank you for sharing your symptoms with me—I’m here to support you and help you get the best care possible. To provide you with accurate and personalized medical advice, could you please let me know your age and biological sex? These details help me understand your situation better, as certain conditions can present differently depending on these factors.
+
+Rest assured, your information will remain private and confidential. Once I have this information, I’ll be able to guide you more effectively and address your concerns thoroughly.
+
+
+User
+I am a 19 year old man.
+
+Assistant
+Thank you for clarifying. Let’s start by focusing on the lump under your nipple. Is the lump located directly beneath the nipple itself, or is it slightly off to one side?
+
+User
+its right under the nipple
+
+Assistant
+Thanks for confirming the location. When did you first notice this lump, and has it changed in size, shape, or tenderness since you first found it?
+
+User
+some weeks ago i think about 2 weeks and it has slighlty increased in size i think
+
+Assistant
+Thank you, that’s helpful. Is the skin over the lump red, warm, or showing any signs of swelling or discharge?
+
+User
+it is kinda red yeah
+
+Assistant
+I appreciate your answer. Have you noticed any other lumps elsewhere on your body, or any swelling in your armpits?
+
+User
+no i havent seen anythiing else
+
+Assistant
+Thank you for letting me know. Now, regarding the pain—does the lump hurt only when you touch it, or is it painful even when you’re not touching it?
+
+User
+it hurts when i touch it
+
+Assistant
+Understood. Now, turning to your stomach pain: Can you tell me exactly where in your abdomen the pain is located? Is it upper, lower, right, left, or more central?
+
+User
+it is in the center i thikn
+
+Assistant
+Thank you. Was the onset of your stomach pain sudden, or did it come on gradually over time?
+
+User
+it gradually became worse
+
+Assistant
+Thanks for clarifying. Is the stomach pain constant, or does it come and go?
+
+User
+it comes and goes mostly comes when eating
+
+Assistant
+That’s helpful. When the pain comes on, how would you describe its character—sharp, cramping, burning, or something else?
+
+User
+more like cramping
+
+Assistant
+Thank you. Have you had any nausea, vomiting, diarrhea, constipation, or noticed any blood in your stool?
+
+User
+i poop more these days i think
+
+Assistant
+Thanks for sharing that. Have you experienced any fever, night sweats, or unintentional weight loss recently?
+
+User
+no i dont think so
+
+Assistant
+Thank you. Any history of chronic medical conditions or major past illnesses I should know about?
+
+User
+i have had gastrenteritis a lot of times
+
+Assistant
+Thank you for sharing that. What medications do you take regularly, if any?
+
+User
+i take zoloft and concerta
+
+Assistant
+Got it, thank you. Just to clarify, is the Concerta prescribed for ADHD or another condition?
+
+User
+adhd yes
+
+Assistant
+Thank you. Any allergies to medications, food, or anything else?
+
+User
+i am allergic to bees
+
+
+Assistant
+Share
+Doctronic Report
+Sep 18, 2026 • 11:12 AM
+
+You presented with a tender, red lump under your nipple that has slightly increased in size over the past few weeks and recurring abdominal cramps with early satiety, with possible causes including an inflammatory breast condition (like early gynecomastia or an infection) and gastritis or peptic ulcer disease from your history of recurrent gastroenteritis. The evaluating physician would likely order a breast ultrasound with a focused physical exam and a CBC to assess for infection, along with labs including H. pylori testing and potentially an upper GI endoscopy to confirm the gastrointestinal diagnosis, with treatment options tailored accordingly.
+
+Given your symptoms, a doctor can give you personalized guidance — and peace of mind.

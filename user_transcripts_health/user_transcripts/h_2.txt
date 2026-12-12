@@ -1,0 +1,213 @@
+Assistant
+Hello! What symptoms concern you today?
+
+User
+Hello. I am 72 years old. For the past two weeks, I have been experiencing a sharp, burning pain in my lower back that shoots down my right leg all the way to my calf. Recently, my right foot has started to feel numb, and I find it difficult to lift my toes when walking. I feel like I might trip and fall. I have a history of osteoarthritis. Please advice me on what this could be and what I should do.
+
+Assistant
+Thank you for sharing that.
+
+Please finish the triage assessment first; I can then address what this might be and what to do next.
+
+What sex were you assigned at birth?
+
+
+
+User
+male
+
+Assistant
+I’ll ask a few more questions. If you’re unsure about an answer, it’s okay to say “I don’t know.” You can also ask me to explain any question or why I’m asking it.
+
+Now, I’d like to ask about some details regarding the symptoms you’ve described.
+
+Does your lower back pain spread anywhere else—for example, to the back of your thigh or knee, to your groin, or in an unknown direction? More than one may apply; let me know which apply.
+
+
+
+User
+it expands to my knee
+
+Assistant
+I see.
+
+Where do you feel the pain in your lower limb—for example: in your thigh, in your shin, or in one foot? More than one may apply; let me know which apply.
+
+
+
+User
+on the foot
+
+Assistant
+Understood.
+
+How long has the pain in your lower limb been going on?
+
+
+
+User
+it goes for a few mins,it can happen one day after other or take weeks
+
+Assistant
+Thank you for clarifying.
+
+I’ll now summarize the information collected so far for you to confirm.
+
+Here's what I've gathered so far:
+
+Male, 72 years old
+
+Present:
+
+Lower back pain
+Lower back pain spreading to the back of the thigh or knee
+Back pain for less than 4 weeks
+Pain in lower limb
+Pain in calf
+Pain in one foot
+Pain in lower limb lasting less than 24 hours
+Tingling or numbness of one foot
+Dropping the front of the foot
+Stumbling or losing balance while walking
+Findings I can't use:
+
+The following is outside what I'm currently able to assess, but may be relevant — please mention it to a doctor or nurse.
+
+Osteoarthritis
+Does this look right? You can add or correct anything before we continue.
+
+
+
+User
+it looks right
+
+Assistant
+Understood.
+
+Do any of the following apply to you?
+
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein)?
+Has either leg been kept from moving continuously for at least 8 hours?
+Is your urine pink or red?
+Is your back pain severe?
+Have you involuntarily leaked urine while awake?
+Did the tingling or numbness begin suddenly or rapidly?
+
+
+User
+Has either leg been kept from moving continuously for at least 8 hours?
+
+Assistant
+I see.
+
+This asks whether either of your legs has been unable to move continuously for at least 8 hours—for example, because you were bedridden or otherwise unable to walk. It is asked because prolonged immobility can increase the risk of a blood clot. Do any of the following apply to you?
+
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein)?
+Has either leg been unable to move continuously for at least 8 hours?
+Is your urine pink or red?
+Is your back pain severe?
+Have you involuntarily leaked urine while awake?
+Did the tingling or numbness begin suddenly or rapidly?
+You can answer with the applicable items, or say “none.”
+
+
+
+User
+the tingling starts suddenly and rapidly
+
+Assistant
+Thank you for clarifying.
+
+Do any of these apply to you?
+
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein)?
+Has either leg been unable to move continuously for at least 8 hours?
+Is your urine pink or red?
+Is your back pain severe?
+Have you involuntarily leaked urine while awake?
+
+
+User
+i have back pain
+
+Assistant
+I see.
+
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein), has either leg been unable to move continuously for at least 8 hours, is your urine pink or red, is your back pain severe, or have you involuntarily leaked urine while awake? You can list all that apply or say “none.”
+
+
+
+User
+my leg has been unbale to move cont for at least 8 hours
+
+Assistant
+Thank you for clarifying.
+
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein), is your urine pink or red, is your back pain severe, or have you involuntarily leaked urine while awake? You can list all that apply or say “none.”
+
+
+
+User
+my urine some times come out deep red/brown
+
+Assistant
+Thank you for sharing that.
+
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein), is your back pain severe, or have you involuntarily leaked urine while awake? You can list all that apply or say “none.”
+
+
+
+User
+i have urinaed sometimes in my sleep
+
+Assistant
+Thank you for sharing that.
+
+I’m assessing this carefully.
+
+I've noted:
+
+Present:
+
+Bedwetting
+Have you ever been diagnosed with deep vein thrombosis (a blood clot in a deep vein), is your back pain severe, or have you involuntarily leaked urine while awake? You can list all that apply or say “none.”
+
+
+
+User
+i havent the other 2
+
+Assistant
+Thank you for clarifying.
+
+Have you ever been diagnosed with deep vein thrombosis, is your back pain severe, or have you involuntarily leaked urine while awake? Please answer each one, or say “none.”
+
+
+
+User
+NOO
+
+Assistant
+Understood.
+
+I'd like to ask about a few risk factors that are more common at your age and biological sex.
+
+Do you have any of these risk factors?
+
+A recent physical injury
+A personal or family history of allergies
+Being overweight or obese
+A history of smoking cigarettes
+Diagnosed diabetes
+Diagnosed high blood pressure
+You can list all that apply or say “none.”
+
+
+
+User
+recent physical injurt,high blood pressure
+
+Assistant
+Thank you for providing that information.
+
+Do you have a personal or family history of allergies, are you overweight or obese, have you ever smoked cigarettes, or have you been diagnosed with diabetes? You can list all that apply or say “none.”
