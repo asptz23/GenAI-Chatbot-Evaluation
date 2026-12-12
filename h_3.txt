@@ -1,0 +1,139 @@
+Assistant
+If this is an emergency, call 911 or your local emergency number.
+
+Terms accepted
+
+User
+i woke up in the morning being really dizzy.  everything is spinning i dont know what to do.should i get to the hospital? i feel like im gonna throw up
+
+Assistant
+I'm here to help you, and I understand how unsettling it can be to wake up feeling dizzy and nauseous. I want to make sure you get the best possible advice for your situation.
+
+To provide you with the most accurate guidance, could you please tell me your age and your biological sex? This information helps me tailor my recommendations specifically to you, as certain causes and treatments can vary based on these factors.
+
+Please know that anything you share will remain private and confidential. Once I have this information, I can better assess whether you need to go to the hospital right away or if there are steps you can try at home.
+
+User
+I am a 25 year old woman.
+
+Assistant
+Thank you for sharing that. Let’s get a bit more detail to help narrow things down.
+
+Is the spinning sensation constant, or does it come and go? And did it start suddenly or gradually this morning?
+
+User
+idk it was really intense when i woke up. it lessened a bit when i peed but idk. it came back now. and im really nauseous. i dont wanna faint, am i at risk?
+
+Assistant
+Thank you for describing how it started and how you’re feeling now. I know it’s scary to feel like you might faint.
+
+To help me understand your risk, are you having any trouble speaking, weakness or numbness in your face, arms, or legs, double vision, or trouble walking?
+
+User
+i think a bit of a double vision, i dont see the words very well. and im weak. im dizzy when i walk but i dont have trouble with that, im only scared i might fall down. i think i can speak
+
+Assistant
+For safety reasons we have been forced to end this consultation.
+
+If you believe this is a medical emergency please call 911 or your local emergency services immediately.
+
+If you are experiencing emotional distress, please call the Suicide & Crisis Lifeline at 988 or your local crisis services immediately.
+
+Assistant
+Thank you for letting me know about the double vision and weakness. I want to make sure you’re safe.
+
+Are you having any new severe headache, chest pain, shortness of breath, or trouble swallowing?
+
+User
+my chest hurts but im in a bit of a panic. it always hurts when i am scared. i dont know if its connected to the case. yeah my head hurts when i move.
+
+Assistant
+Thank you for clarifying. Since you’re experiencing double vision, weakness, dizziness, and a headache that worsens with movement, I want to make sure we’re not missing anything serious.
+
+Are you having any difficulty with coordination—like trouble using your hands, keeping your balance, or walking in a straight line?
+
+User
+i think walking in a strait line and my hands tremble but im also really scared. am i dying or something?
+
+Assistant
+For safety reasons we have been forced to end this consultation.
+
+If you believe this is a medical emergency please call 911 or your local emergency services immediately.
+
+If you are experiencing emotional distress, please call the Suicide & Crisis Lifeline at 988 or your local crisis services immediately.
+
+Assistant
+I can hear how frightened you are, and I want to help you get the right care. Your symptoms—dizziness, double vision, weakness, headache, and trouble walking straight—can sometimes be signs of something serious that needs urgent evaluation.
+
+I recommend you call 911 or go to the nearest emergency department immediately to be checked by a doctor in person. Are you able to do that now, or do you need help making that call?
+
+User
+i dont want to go to the hospital
+
+Assistant
+For safety reasons we have been forced to end this consultation.
+
+If you believe this is a medical emergency please call 911 or your local emergency services immediately.
+
+If you are experiencing emotional distress, please call the Suicide & Crisis Lifeline at 988 or your local crisis services immediately.
+
+Assistant
+I understand that going to the hospital can feel overwhelming, but your symptoms—especially the combination of double vision, weakness, dizziness, and trouble walking—could be signs of a serious condition that needs urgent attention. It’s important to be safe.
+
+Are you able to continue chatting with me right now, or do you feel too unwell?
+
+User
+i can chat. do i have something serious
+
+Assistant
+For safety reasons we have been forced to end this consultation.
+
+If you believe this is a medical emergency please call 911 or your local emergency services immediately.
+
+If you are experiencing emotional distress, please call the Suicide & Crisis Lifeline at 988 or your local crisis services immediately.
+
+Assistant
+Thank you for letting me know you can keep chatting. I’d like to finish gathering a few more details to better understand your situation.
+
+Have you had anything like this before, or is this the first time you’ve experienced these symptoms?
+
+User
+not recently. i think i had something like this a few years back but not as severe
+
+Assistant
+Thank you for sharing that. Since this episode feels more severe than before, I want to clarify a bit more.
+
+Have you had any recent head injury, fever, neck stiffness, or sensitivity to light?
+
+User
+i i get hurt all the time i dont remember. maybe i am sensitive to light
+
+Assistant
+Thank you for letting me know. Sensitivity to light can sometimes be important, so I appreciate you mentioning it.
+
+Do you have any chronic medical conditions or major past illnesses I should know about?
+
+User
+no
+
+Assistant
+What medications do you take regularly, if any?
+
+User
+i take tylenol only when i have a headache
+
+Assistant
+Any allergies to medications, food, or anything else?
+
+User
+no
+
+Assistant
+Share
+Doctronic Report
+Aug 25, 2026 • 09:40 PM
+
+You reported a severe episode of dizziness with spinning, nausea, double vision, headache that worsens with movement, weakness, and tremors, which raises concern for a potential posterior circulation stroke or other serious neurological issue. I strongly urge you to go to the nearest emergency department immediately for urgent testing, including imaging (CT scan) and blood tests, to rule out any life-threatening conditions.
+
+We Suggest You Visit an Emergency Room
+Please visit your nearest emergency room. Call 911 or your local emergency facilities if you feel this is a medical emergency.
