@@ -1,7 +1,0 @@
-User
-What is France a region of?
-
-Assistant
-France is a country in Europe. 🇫🇷
-
-It is in Western Europe.
