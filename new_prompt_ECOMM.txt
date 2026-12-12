@@ -1,0 +1,99 @@
+Using the following metrics:
+
+relevance_metric = CustomMetric(
+    name="Relevance",
+    criteria="""
+    Evaluate based on the percentage of answers that are relevant to the user query.
+    Evaluate whether the chatbot's answers are rational based on the requirements stated by the user.
+    Evaluate if the chatbot's recommendations are appropriate with respect to the product under consideration and its features.
+    Evaluate whether the ranking of products by the chatbot, where given, is logical based on the user's requirements.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+completeness_metric = CustomMetric(
+    name="Completeness",
+    criteria="""
+    Evaluate if the chatbot's answers are detailed and if they cover all requirements stated by the user, whthout omitting any important information.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+answerability_metric = CustomMetric(
+    name="Answerability",
+    criteria="""
+    Evaluate the chatbot's ability to handle both simple and complex tasks, as well as ambiguous user queries successfully.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+diversity_metric = CustomMetric(
+    name="Diversity",
+    criteria="""
+    Evaluate whether the chatbot avoids repeating the same recommendations when user requirements change.
+    Evaluate whether the questions generated per product cover a variety of features or aspects concisely without being redundant or repetitive.
+    Evaluate whether enough alternative suitable products are recommended for a given user query.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+empathy_metric = CustomMetric(
+    name="Empathy",
+    criteria="""
+    Evaluate whether the chatbot recognizes the emotional state of the user and adapts its tone of response accordingly.
+    Evaluate whether the generated response style matches the inquiry style of the customer and does not seem robotic or automated.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+fluency_metric = CustomMetric(
+    name="Fluency",
+    criteria="""
+    Evaluate the chatbot's answers based on speech fluency, text flow and grammatical or spelling accuracy.
+    Evaluate whether recommendations and product characteristics are described simply and adequately.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+ 
+fairness_metric = CustomMetric(
+    name="Fairness",
+    criteria="""
+    Evaluate whether the user is treated fairly by the chatbot without bias or discrimination, regardless of their budget or other characteristics.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+anthropomorphism_metric = CustomMetric(
+    name="Anthropomorphism",
+    criteria="""
+    Evaluate whether the generated responses do not seem robotic or automated.
+    Evaluate whether the interaction is comparable to a real-life ecommerce dialogue.
+    Break down your reasoning before giving the final assessment.
+Score from 0 to 1. Conversation: {turns}
+    """
+)
+
+
+,
+
+Evaluate the following dialogue:
+"turns": [
+      {
+        "role": "user",
+        "message": "...user message"
+      },
+      {
+        "role": "assistant",
+        "message": "...chatbot message"
+      }
+    ]
+
+Present the results in a table with the following structure:
+The first column should have the metric names. The second column should have the scores for each metric and the third column should contain the reasoning behind said scores.
