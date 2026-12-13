@@ -2,7 +2,7 @@
 ## Overview
 Comparison of user vs LLM-rater scores, for three distinct domains (Health, Ecommerce, Education), and 36 user-chatbot scenario-based dialogues
 
-
+## Highlights
 - 3 domains
 - 2 chatbots per domain
 - 6 dialogues per chatbot
